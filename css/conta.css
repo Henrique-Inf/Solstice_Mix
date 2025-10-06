@@ -1,0 +1,21 @@
+/* Estilo para a página da Conta */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+main {
+    flex: 1;
+}
+
+.order-card .card-header {
+    background-color: #f8f9fa;
+    font-size: 0.9rem;
+}
+
+.order-card ul {
+    padding-left: 1.2rem;
+    font-size: 0.95rem;
+}

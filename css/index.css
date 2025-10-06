@@ -1,0 +1,55 @@
+/* Estilos para a página inicial */
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                url('../Imagenspri/cafe_ex.jpg'); /* Corrigido o caminho da imagem */
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+h2 {
+    color: #6f4c3e;
+    position: relative;
+    padding-bottom: 15px;
+    font-weight: bold;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 3px;
+    background-color: #6f4c3e;
+}
+
+.btn-primary {
+    background-color: #6f4c3e;
+    border-color: #6f4c3e;
+}
+
+.btn-primary:hover {
+    background-color: #5a3c30;
+    border-color: #5a3c30;
+}
+
+.card {
+    border: 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+footer {
+    background-color: #343a40;
+}

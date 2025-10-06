@@ -1,0 +1,36 @@
+/* Estilo para a página de Cadastro */
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+h2 {
+    color: #6f4c3e;
+    font-weight: bold;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.btn-primary {
+    background-color: #6f4c3e;
+    border-color: #6f4c3e;
+}
+
+.btn-primary:hover {
+    background-color: #5a3c30;
+    border-color: #5a3c30;
+}
+
+footer {
+    background-color: #343a40;
+}

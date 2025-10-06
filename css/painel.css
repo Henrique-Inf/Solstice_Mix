@@ -1,0 +1,122 @@
+/* Estilos para Painel de Gestão */
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #343a40;
+    color: white;
+    padding: 20px;
+    flex-shrink: 0;
+}
+
+.sidebar h3 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar a.nav-link {
+    color: white;
+    text-decoration: none;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    display: block;
+    transition: background-color 0.3s ease;
+}
+
+.sidebar a.nav-link:hover, .sidebar a.nav-link.active {
+    background-color: #495057;
+}
+
+.main-content {
+    flex-grow: 1;
+    padding: 30px;
+    overflow-x: auto;
+}
+
+.main-content h2 {
+    color: #6f4c3e;
+    position: relative;
+    padding-bottom: 15px;
+    margin-bottom: 2rem;
+}
+
+.main-content h2::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 3px;
+    background-color: #6f4c3e;
+}
+
+.btn-primary {
+    background-color: #6f4c3e;
+    border-color: #6f4c3e;
+}
+.btn-primary:hover {
+    background-color: #5a3c30;
+    border-color: #5a3c30;
+}
+
+.card {
+    border: 1px solid #dee2e6;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.grid-itens {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.permissions-table td {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    vertical-align: middle;
+}
+
+.requires-edit-permission {
+    display: none;
+}
+
+.chart-container {
+    position: relative;
+    height: 300px;
+    width: 100%;
+}
+
+/* === INÍCIO DA CORREÇÃO DEFINITIVA DO FORMULÁRIO FINANCEIRO === */
+
+#expense-form {
+  display: flex;         /* Usa flexbox para o layout */
+  flex-wrap: wrap;       /* Permite que os itens quebrem para a próxima linha */
+  align-items: flex-end; /* Alinha os itens na base (importante para o botão) */
+  gap: 1rem;             /* Adiciona um espaçamento de 1rem entre cada item */
+  padding-top: 1rem;     /* Adiciona um espaço acima do formulário */
+}
+
+/* Define o comportamento de cada campo dentro do formulário */
+#expense-form .form-field {
+  flex-grow: 1;          /* Permite que os campos cresçam para preencher o espaço */
+  flex-basis: 180px;     /* Define uma largura base de 180px para cada campo */
+}
+
+/* Ajuste específico para o campo de descrição, para que ele ocupe mais espaço */
+#expense-form .form-field:first-child {
+  flex-basis: 300px;
+}
+
+/* Garante que o input de data tenha uma aparência mínima e funcional */
+#expense-date {
+    min-height: 38px; /* Altura mínima igual a de um botão padrão do Bootstrap */
+}
+
+/* === FIM DA CORREÇÃO === */
